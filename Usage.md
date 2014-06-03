@@ -2,7 +2,8 @@
 
 Direct usage of the serial implementation:
 
-`SerialDevice device = new SerialDevice("COM4", SerialDevice.DEFAULT_BAUD_RATE_FCC);
+```java
+SerialDevice device = new SerialDevice("COM4", SerialDevice.DEFAULT_BAUD_RATE_FCC);
 device.addDeviceConnectionListener(new DeviceConnectionListener() {
             @Override
             public void connected(Device device) {
@@ -15,10 +16,12 @@ device.addDeviceConnectionListener(new DeviceConnectionListener() {
             }
         });
 
-device.connect();`
+device.connect();
+```
 
 Usage of the Manager (work in progress):
-`DeviceManager deviceManager = new DeviceManager();
+```java
+DeviceManager deviceManager = new DeviceManager();
 deviceManager.addDeviceConnectionListener(new DeviceConnectionListener() {
             @Override
             public void connected(Device device) {
@@ -33,33 +36,40 @@ deviceManager.addDeviceConnectionListener(new DeviceConnectionListener() {
 
 Device device = deviceManager.registerDevice(DeviceManager.DEVICE_TYPE.COM1, deviceId,SerialDevice.DEFAULT_BAUD_RATE_FCC);
             
-device.connect();`
+device.connect();
+```
 
 ## Read from bus
 
 Get the last received value:
 
-`device.getBusAddress(bus,address).getData();`
+```java
+device.getBusAddress(bus,address).getData();
+```
 
 Usage of the listener to received asynchronous state changes:
 
-`device.getBusAddress(bus,address).addListener(new BusAddressListener() {
+```java
+device.getBusAddress(bus,address).addListener(new BusAddressListener() {
                 @Override
                 public void dataChanged(byte oldValue, byte newValue) {
                    
                 }
-});`
+});
+```
 
 ## Write to bus
 
 Send byte value:
 
-`device.getBusAddress(bus,address).sendData(data)`
+```java
+device.getBusAddress(bus,address).sendData(data);
+```
 
 Change bits of data byte:
 
-`
+```java
 BusAddress busAddress = device.getBusAddress(bus,address);
 busAddress.setBit(1).setBit(2).setBit(5).clearBit(7);
 busAddress.send();
-`
+```
