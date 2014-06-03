@@ -1,3 +1,5 @@
+Use an address of bus 0 for the decoder:
+
 ```java
 TrainModule trainModule = device.getTrainModule((byte) 3);
 trainModule.setLight(true);
