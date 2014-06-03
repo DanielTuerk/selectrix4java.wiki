@@ -1,5 +1,8 @@
 Welcome to the selecttrix4java wiki!
 
+The library is for an low level usage to read and write data.
+The modules are created as high level API.
+
 ## Features:
 * SX 1
 * change data of bus address
