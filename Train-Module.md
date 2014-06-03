@@ -1,4 +1,4 @@
-```
+```java
 TrainModule trainModule = device.getTrainModule((byte) 3);
 trainModule.setLight(true);
 trainModule.setDirection(TrainModule.DRIVING_DIRECTION.FORWARD);
