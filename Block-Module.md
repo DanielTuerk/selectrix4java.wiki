@@ -1,3 +1,4 @@
+## Block Module
 Use an address of bus 1 for the module:
 
 ```java
@@ -13,4 +14,13 @@ blockModule.addBlockListener(new BlockListener() {
                     
                 }
 });
+```
+
+## Feedback Block Module
+Extends the Block Module and receive the decoder informations.
+```java
+```
+
+Control the block by setting the driving level. Each train entering/exiting will be updated.
+```java
 ```
