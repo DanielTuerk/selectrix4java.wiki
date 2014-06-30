@@ -15,5 +15,4 @@ Feel free to join and help to improve selecttrix4java!
 * train module to wrap the data
 
 ## Missing:
-* block module for taken track parts
 * read and configure bus formats (e.g. SX1)
