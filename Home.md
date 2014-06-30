@@ -13,6 +13,7 @@ Feel free to join and help to improve selecttrix4java!
 * change data of bus address
 * async events for data changes of an bus address
 * train module to wrap the data
+* block module for taken track parts
 
 ## Missing:
 * read and configure bus formats (e.g. SX1)
