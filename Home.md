@@ -6,7 +6,7 @@ The modules are created as high level API.
 The current state of development depending on my own project [controlcenter](https://github.com/DanielTuerk/controlcenter) to control my own model railroad.
 This means that mainly features for my usage are developed for the library.
 
-Feel free to join and help to improve selecttrix4java!
+Feel free to join and help to improve selectrix4java!
 
 ## Features:
 * SX 1
