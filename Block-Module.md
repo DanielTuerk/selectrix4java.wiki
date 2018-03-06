@@ -19,8 +19,17 @@ blockModule.addBlockListener(new BlockListener() {
 ## Feedback Block Module
 Extends the Block Module and receive the decoder informations.
 ```java
-```
+byte address = 10;
+BlockModule blockModule = device.getFeedbackBlockModule(10, 10 + 2, 10 + 1);
+blockModule.addFeedbackBlockListener(new BlockListener() {
+                @Override
+                public void trainEnterBlock(int blockNumber, int trainAddress, boolean forward) {
+                    
+                }
 
-Control the block by setting the driving level. Each train entering/exiting will be updated.
-```java
+                @Override
+                public void trainLeaveBlock(int blockNumber, int trainAddress, boolean forward) {
+                    
+                }
+});
 ```
