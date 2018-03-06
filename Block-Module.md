@@ -20,7 +20,7 @@ blockModule.addBlockListener(new BlockListener() {
 Extends the Block Module and receive the decoder informations.
 ```java
 byte address = 10;
-BlockModule blockModule = device.getFeedbackBlockModule(10, 10 + 2, 10 + 1);
+FeedbackBlockModule blockModule = device.getFeedbackBlockModule(address, address + 2, address + 1);
 blockModule.addFeedbackBlockListener(new BlockListener() {
                 @Override
                 public void trainEnterBlock(int blockNumber, int trainAddress, boolean forward) {
