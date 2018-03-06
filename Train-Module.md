@@ -58,4 +58,3 @@ trainModule.setLight(false);
 
 TODO:
 * multi addresses
-* function mapping and state change (only horn and light working atm)
